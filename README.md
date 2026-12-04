@@ -35,6 +35,8 @@ This public repository currently provides product and contact information. A pub
 
 See the [availability page](https://netconverter.ai/local.html#availability) for current status and scope.
 
+Latest documented private preview: **2.0.7.12** — [Local release notes](RELEASE-NOTES-2.0.7.12.md), including [2.0.7.11 estate reporting](RELEASE-NOTES-2.0.7.11.md). These notes do not announce a public installer or target-device migration acceptance.
+
 ## Resources
 
 - [NetConverter website](https://netconverter.ai)
