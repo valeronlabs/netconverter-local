@@ -1,9 +1,45 @@
 # NetConverter Local
 
-NetConverter Local is the Docker appliance for collecting, reviewing and comparing firewall, router and switch configurations on your own network. It is part of [NetConverter](https://netconverter.ai), by ValeronLabs LLC.
+**Collect, inspect and prepare firewall configurations on your own network.**
 
-## Installation
+NetConverter Local is an on-site Docker appliance from [NetConverter](https://netconverter.ai), by **ValeronLabs LLC**. It brings supported configuration files and collector captures into a local workspace for device review, basic audits and migration preparation.
 
-NetConverter Local is distributed as prebuilt Docker images. The installation files for the current release, 2.0.7.4, are being republished here in that form.
+## Contact us
 
-Until they are posted, please contact your NetConverter representative for the current package.
+Interested in evaluating NetConverter Local, planning a migration or discussing your environment?
+
+- **Email:** [contact@netconverter.ai](mailto:contact@netconverter.ai)
+- **Discuss your project:** [Contact NetConverter](https://netconverter.ai/engage.html)
+- **Product preview and availability:** [NetConverter Local](https://netconverter.ai/local.html)
+
+Tell us your source and target platforms, software versions, approximate device count and intended workflow so we can confirm the appropriate evaluation scope.
+
+## What you can do
+
+For supported platforms and captures:
+
+- Import configuration files and collector archives.
+- Review individual firewalls, policies, objects and network configuration.
+- Inspect captured FMC NAT policies, security group tags and device-attached VPN records.
+- Run basic local assessments, review object dependencies and investigate potential cleanup opportunities.
+- Export device reports and handoff packages containing captured configuration and object data.
+- Explicitly submit supported packages to the hosted NetConverter service for migration, further analysis, validation and optimization.
+
+Coverage depends on the platform, collector version and evidence captured. Missing capture data remains a gap; an unused-object finding is a review candidate, not an instruction to delete it. Hosted operations require connectivity and an enabled account.
+
+## Availability and installation
+
+**NetConverter Local is currently an evaluation preview.** Contact us for the current evaluation package and installation guidance.
+
+This public repository currently provides product and contact information. A public Docker installation bundle is not yet available here. The distribution is intended to use prebuilt Docker images; the private application and translation engine source are not published in this repository.
+
+See the [availability page](https://netconverter.ai/local.html#availability) for current status and scope.
+
+## Resources
+
+- [NetConverter website](https://netconverter.ai)
+- [Documentation](https://netconverter.ai/docs/index.html)
+- [Release notes](https://netconverter.ai/docs/release-notes.html)
+- [Public collector scripts](https://github.com/valeronlabs/netconverter-collectors)
+
+© 2026 ValeronLabs LLC.
