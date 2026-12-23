@@ -35,7 +35,7 @@ This public repository currently provides product and contact information. A pub
 
 See the [availability page](https://netconverter.ai/local.html#availability) for current status and scope.
 
-Latest documented private preview: **2.0.7.18** — [Local release notes](RELEASE-NOTES-2.0.7.18.md), including [2.0.7.17 rule targets](RELEASE-NOTES-2.0.7.17.md), [2.0.7.16 Panorama counts](RELEASE-NOTES-2.0.7.16.md), [2.0.7.15 single-firewall FMC packages](RELEASE-NOTES-2.0.7.15.md), [2.0.7.14 security profiles](RELEASE-NOTES-2.0.7.14.md), [2.0.7.13 Summary correction](RELEASE-NOTES-2.0.7.13.md), [2.0.7.12 capture handling](RELEASE-NOTES-2.0.7.12.md) and [2.0.7.11 estate reporting](RELEASE-NOTES-2.0.7.11.md). These notes do not announce a public installer or target-device migration acceptance.
+Latest documented private preview: **2.0.7.19** — [Local release notes](RELEASE-NOTES-2.0.7.19.md), including [2.0.7.18 Panorama editing](RELEASE-NOTES-2.0.7.18.md), [2.0.7.17 rule targets](RELEASE-NOTES-2.0.7.17.md), [2.0.7.16 Panorama counts](RELEASE-NOTES-2.0.7.16.md), [2.0.7.15 single-firewall FMC packages](RELEASE-NOTES-2.0.7.15.md), [2.0.7.14 security profiles](RELEASE-NOTES-2.0.7.14.md), [2.0.7.13 Summary correction](RELEASE-NOTES-2.0.7.13.md), [2.0.7.12 capture handling](RELEASE-NOTES-2.0.7.12.md) and [2.0.7.11 estate reporting](RELEASE-NOTES-2.0.7.11.md). These notes do not announce a public installer or target-device migration acceptance.
 
 ## Resources
 
